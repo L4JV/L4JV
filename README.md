@@ -4,7 +4,7 @@
 
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/L4JV/github-stats/generated/overview.svg" height="150" alt="stats graph" /> 
-  <img src="https://streak-stats.demolab.com?user=L4JV&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=L4JV&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&hide_longest_streak=true" height="150" alt="streak graph"  />
   <img src="https://raw.githubusercontent.com/L4JV/github-stats/generated/languages.svg" height="150" alt="languages graph" /> 
 </div>
 
@@ -60,4 +60,5 @@
 <img data-importer="snake" src="https://raw.githubusercontent.com/L4JV/L4JV/snake-output/snake.svg" alt="Snake animation" />
 
 ###
+
 
